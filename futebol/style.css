@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+    font-family: Arial, Helvetica, sans-serif;
+color: #e00000;
+line-height: 1.7;
+
+}
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.cabecalho  {
+    background-color: #e00000;
+    padding: 20px;
+    position:sticky
+    top 0;
+    z-index: 1000;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.8)
+
+}
+ .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+ }

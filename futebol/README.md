@@ -13,7 +13,8 @@ Deixe o seu site parecido com este print. As regras e a pontuação estão no [e
 | Fundo da página | `#f1f7f2` |
 | Texto da página | `#1d2b22` |
 | Fundo dos cards | `#ffffff` |
-| Contorno dos cards | Borda só em cima, com 5px (`border-top`), cor `#14532d` |
+| Contorno dos cards | Borda só em cima, com 5px (`border
+</body>-top`), cor `#14532d` |
 | Cantos dos cards, da imagem e do botão | `8px` |
 | Linhas da tabela | `#14532d`, com 2px |
 | Botão | `#14532d`, com texto `#ffffff` |
